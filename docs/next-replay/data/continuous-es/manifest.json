@@ -1,0 +1,1667 @@
+{
+  "id": "local-es-continuous-ny-v1",
+  "symbol": "ES",
+  "contract": "ES1!",
+  "continuous": true,
+  "recommended": true,
+  "name": "ES 连续主力 · 成交量换月",
+  "kind": "historical",
+  "interval": 60,
+  "timezone": "America/New_York",
+  "basis": "连续主力 · 不复权原价",
+  "source": "本地 ES 单月合约拼接 · 前一完整交易日成交量 · 单向换月",
+  "path": "/data/continuous-es/manifest.json",
+  "encoding": "continuous-shards-v1",
+  "from": 1197586800,
+  "to": 1784926740,
+  "count": 6509371,
+  "defaultStart": 1767364200,
+  "shards": [
+    {
+      "path": "/data/continuous-es/2007-12.json.gz",
+      "count": 13161,
+      "from": 1197586800,
+      "to": 1199135640
+    },
+    {
+      "path": "/data/continuous-es/2008-01.json.gz",
+      "count": 29183,
+      "from": 1199271600,
+      "to": 1201841940
+    },
+    {
+      "path": "/data/continuous-es/2008-02.json.gz",
+      "count": 27585,
+      "from": 1201842000,
+      "to": 1204319700
+    },
+    {
+      "path": "/data/continuous-es/2008-03.json.gz",
+      "count": 27387,
+      "from": 1204498800,
+      "to": 1207022340
+    },
+    {
+      "path": "/data/continuous-es/2008-04.json.gz",
+      "count": 29135,
+      "from": 1207022400,
+      "to": 1209614340
+    },
+    {
+      "path": "/data/continuous-es/2008-05.json.gz",
+      "count": 27699,
+      "from": 1209614400,
+      "to": 1212178500
+    },
+    {
+      "path": "/data/continuous-es/2008-06.json.gz",
+      "count": 27815,
+      "from": 1212357600,
+      "to": 1214884680
+    },
+    {
+      "path": "/data/continuous-es/2008-07.json.gz",
+      "count": 30280,
+      "from": 1214884800,
+      "to": 1217563140
+    },
+    {
+      "path": "/data/continuous-es/2008-08.json.gz",
+      "count": 27255,
+      "from": 1217563200,
+      "to": 1220241540
+    },
+    {
+      "path": "/data/continuous-es/2008-09.json.gz",
+      "count": 29533,
+      "from": 1220241600,
+      "to": 1222833540
+    },
+    {
+      "path": "/data/continuous-es/2008-10.json.gz",
+      "count": 31349,
+      "from": 1222833600,
+      "to": 1225484040
+    },
+    {
+      "path": "/data/continuous-es/2008-11.json.gz",
+      "count": 27413,
+      "from": 1225666800,
+      "to": 1228107540
+    },
+    {
+      "path": "/data/continuous-es/2008-12.json.gz",
+      "count": 28635,
+      "from": 1228107600,
+      "to": 1230758100
+    },
+    {
+      "path": "/data/continuous-es/2009-01.json.gz",
+      "count": 27689,
+      "from": 1230894000,
+      "to": 1233350040
+    },
+    {
+      "path": "/data/continuous-es/2009-02.json.gz",
+      "count": 27157,
+      "from": 1233529200,
+      "to": 1235769240
+    },
+    {
+      "path": "/data/continuous-es/2009-03.json.gz",
+      "count": 30589,
+      "from": 1235948400,
+      "to": 1238558340
+    },
+    {
+      "path": "/data/continuous-es/2009-04.json.gz",
+      "count": 28817,
+      "from": 1238558400,
+      "to": 1241150340
+    },
+    {
+      "path": "/data/continuous-es/2009-05.json.gz",
+      "count": 28378,
+      "from": 1241150400,
+      "to": 1243828740
+    },
+    {
+      "path": "/data/continuous-es/2009-06.json.gz",
+      "count": 29745,
+      "from": 1243828800,
+      "to": 1246420740
+    },
+    {
+      "path": "/data/continuous-es/2009-07.json.gz",
+      "count": 30593,
+      "from": 1246420800,
+      "to": 1249071300
+    },
+    {
+      "path": "/data/continuous-es/2009-08.json.gz",
+      "count": 28962,
+      "from": 1249250400,
+      "to": 1251777540
+    },
+    {
+      "path": "/data/continuous-es/2009-09.json.gz",
+      "count": 29371,
+      "from": 1251777600,
+      "to": 1254369540
+    },
+    {
+      "path": "/data/continuous-es/2009-10.json.gz",
+      "count": 29542,
+      "from": 1254369600,
+      "to": 1256933640
+    },
+    {
+      "path": "/data/continuous-es/2009-11.json.gz",
+      "count": 28427,
+      "from": 1257116400,
+      "to": 1259643540
+    },
+    {
+      "path": "/data/continuous-es/2009-12.json.gz",
+      "count": 28756,
+      "from": 1259643600,
+      "to": 1262294040
+    },
+    {
+      "path": "/data/continuous-es/2010-01.json.gz",
+      "count": 27192,
+      "from": 1262559600,
+      "to": 1265000340
+    },
+    {
+      "path": "/data/continuous-es/2010-02.json.gz",
+      "count": 26975,
+      "from": 1265000400,
+      "to": 1267419540
+    },
+    {
+      "path": "/data/continuous-es/2010-03.json.gz",
+      "count": 30873,
+      "from": 1267419600,
+      "to": 1270094340
+    },
+    {
+      "path": "/data/continuous-es/2010-04.json.gz",
+      "count": 28819,
+      "from": 1270094400,
+      "to": 1272658440
+    },
+    {
+      "path": "/data/continuous-es/2010-05.json.gz",
+      "count": 28932,
+      "from": 1272837600,
+      "to": 1275364740
+    },
+    {
+      "path": "/data/continuous-es/2010-06.json.gz",
+      "count": 30246,
+      "from": 1275364800,
+      "to": 1277956740
+    },
+    {
+      "path": "/data/continuous-es/2010-07.json.gz",
+      "count": 29396,
+      "from": 1277956800,
+      "to": 1280520840
+    },
+    {
+      "path": "/data/continuous-es/2010-08.json.gz",
+      "count": 30431,
+      "from": 1280700000,
+      "to": 1283313540
+    },
+    {
+      "path": "/data/continuous-es/2010-09.json.gz",
+      "count": 29694,
+      "from": 1283313600,
+      "to": 1285905540
+    },
+    {
+      "path": "/data/continuous-es/2010-10.json.gz",
+      "count": 28680,
+      "from": 1285905600,
+      "to": 1288583940
+    },
+    {
+      "path": "/data/continuous-es/2010-11.json.gz",
+      "count": 29644,
+      "from": 1288584000,
+      "to": 1291179540
+    },
+    {
+      "path": "/data/continuous-es/2010-12.json.gz",
+      "count": 29224,
+      "from": 1291179600,
+      "to": 1293830040
+    },
+    {
+      "path": "/data/continuous-es/2011-01.json.gz",
+      "count": 28627,
+      "from": 1294009200,
+      "to": 1296536340
+    },
+    {
+      "path": "/data/continuous-es/2011-02.json.gz",
+      "count": 26981,
+      "from": 1296536400,
+      "to": 1298955540
+    },
+    {
+      "path": "/data/continuous-es/2011-03.json.gz",
+      "count": 31678,
+      "from": 1298955600,
+      "to": 1301630340
+    },
+    {
+      "path": "/data/continuous-es/2011-04.json.gz",
+      "count": 26903,
+      "from": 1301630400,
+      "to": 1304108040
+    },
+    {
+      "path": "/data/continuous-es/2011-05.json.gz",
+      "count": 30107,
+      "from": 1304287200,
+      "to": 1306900740
+    },
+    {
+      "path": "/data/continuous-es/2011-06.json.gz",
+      "count": 30199,
+      "from": 1306900800,
+      "to": 1309492740
+    },
+    {
+      "path": "/data/continuous-es/2011-07.json.gz",
+      "count": 28422,
+      "from": 1309492800,
+      "to": 1312171140
+    },
+    {
+      "path": "/data/continuous-es/2011-08.json.gz",
+      "count": 31795,
+      "from": 1312171200,
+      "to": 1314849540
+    },
+    {
+      "path": "/data/continuous-es/2011-09.json.gz",
+      "count": 29629,
+      "from": 1314849600,
+      "to": 1317413640
+    },
+    {
+      "path": "/data/continuous-es/2011-10.json.gz",
+      "count": 29387,
+      "from": 1317592800,
+      "to": 1320119940
+    },
+    {
+      "path": "/data/continuous-es/2011-11.json.gz",
+      "count": 29900,
+      "from": 1320120000,
+      "to": 1322715540
+    },
+    {
+      "path": "/data/continuous-es/2011-12.json.gz",
+      "count": 27780,
+      "from": 1322715600,
+      "to": 1325279640
+    },
+    {
+      "path": "/data/continuous-es/2012-01.json.gz",
+      "count": 28203,
+      "from": 1325588400,
+      "to": 1328072340
+    },
+    {
+      "path": "/data/continuous-es/2012-02.json.gz",
+      "count": 28573,
+      "from": 1328072400,
+      "to": 1330577940
+    },
+    {
+      "path": "/data/continuous-es/2012-03.json.gz",
+      "count": 29743,
+      "from": 1330578000,
+      "to": 1333138440
+    },
+    {
+      "path": "/data/continuous-es/2012-04.json.gz",
+      "count": 28484,
+      "from": 1333317600,
+      "to": 1335844740
+    },
+    {
+      "path": "/data/continuous-es/2012-05.json.gz",
+      "count": 31304,
+      "from": 1335844800,
+      "to": 1338523140
+    },
+    {
+      "path": "/data/continuous-es/2012-06.json.gz",
+      "count": 28475,
+      "from": 1338523200,
+      "to": 1341000840
+    },
+    {
+      "path": "/data/continuous-es/2012-07.json.gz",
+      "count": 29948,
+      "from": 1341180000,
+      "to": 1343793540
+    },
+    {
+      "path": "/data/continuous-es/2012-08.json.gz",
+      "count": 30900,
+      "from": 1343793600,
+      "to": 1346444100
+    },
+    {
+      "path": "/data/continuous-es/2012-09.json.gz",
+      "count": 27316,
+      "from": 1346623200,
+      "to": 1349063940
+    },
+    {
+      "path": "/data/continuous-es/2012-10.json.gz",
+      "count": 30681,
+      "from": 1349064000,
+      "to": 1351742340
+    },
+    {
+      "path": "/data/continuous-es/2012-11.json.gz",
+      "count": 29237,
+      "from": 1351742400,
+      "to": 1354313640
+    },
+    {
+      "path": "/data/continuous-es/2012-12.json.gz",
+      "count": 26452,
+      "from": 1354489200,
+      "to": 1356992040
+    },
+    {
+      "path": "/data/continuous-es/2013-01.json.gz",
+      "count": 29427,
+      "from": 1357124400,
+      "to": 1359694740
+    },
+    {
+      "path": "/data/continuous-es/2013-02.json.gz",
+      "count": 26933,
+      "from": 1359694800,
+      "to": 1362113940
+    },
+    {
+      "path": "/data/continuous-es/2013-03.json.gz",
+      "count": 27281,
+      "from": 1362114000,
+      "to": 1364788740
+    },
+    {
+      "path": "/data/continuous-es/2013-04.json.gz",
+      "count": 30029,
+      "from": 1364788800,
+      "to": 1367380740
+    },
+    {
+      "path": "/data/continuous-es/2013-05.json.gz",
+      "count": 30653,
+      "from": 1367380800,
+      "to": 1370034840
+    },
+    {
+      "path": "/data/continuous-es/2013-06.json.gz",
+      "count": 27796,
+      "from": 1370210400,
+      "to": 1372651140
+    },
+    {
+      "path": "/data/continuous-es/2013-07.json.gz",
+      "count": 30735,
+      "from": 1372651200,
+      "to": 1375329540
+    },
+    {
+      "path": "/data/continuous-es/2013-08.json.gz",
+      "count": 29654,
+      "from": 1375329600,
+      "to": 1377897240
+    },
+    {
+      "path": "/data/continuous-es/2013-09.json.gz",
+      "count": 28551,
+      "from": 1378072800,
+      "to": 1380599940
+    },
+    {
+      "path": "/data/continuous-es/2013-10.json.gz",
+      "count": 31419,
+      "from": 1380600000,
+      "to": 1383278340
+    },
+    {
+      "path": "/data/continuous-es/2013-11.json.gz",
+      "count": 27585,
+      "from": 1383278400,
+      "to": 1385748840
+    },
+    {
+      "path": "/data/continuous-es/2013-12.json.gz",
+      "count": 27331,
+      "from": 1385938800,
+      "to": 1388528040
+    },
+    {
+      "path": "/data/continuous-es/2014-01.json.gz",
+      "count": 28964,
+      "from": 1388660400,
+      "to": 1391206440
+    },
+    {
+      "path": "/data/continuous-es/2014-02.json.gz",
+      "count": 27099,
+      "from": 1391382000,
+      "to": 1393625640
+    },
+    {
+      "path": "/data/continuous-es/2014-03.json.gz",
+      "count": 29126,
+      "from": 1393801200,
+      "to": 1396324740
+    },
+    {
+      "path": "/data/continuous-es/2014-04.json.gz",
+      "count": 28479,
+      "from": 1396324800,
+      "to": 1398916740
+    },
+    {
+      "path": "/data/continuous-es/2014-05.json.gz",
+      "count": 28933,
+      "from": 1398916800,
+      "to": 1401484440
+    },
+    {
+      "path": "/data/continuous-es/2014-06.json.gz",
+      "count": 28396,
+      "from": 1401660000,
+      "to": 1404187140
+    },
+    {
+      "path": "/data/continuous-es/2014-07.json.gz",
+      "count": 30394,
+      "from": 1404187200,
+      "to": 1406865540
+    },
+    {
+      "path": "/data/continuous-es/2014-08.json.gz",
+      "count": 28193,
+      "from": 1406865600,
+      "to": 1409543700
+    },
+    {
+      "path": "/data/continuous-es/2014-09.json.gz",
+      "count": 29360,
+      "from": 1409544000,
+      "to": 1412135940
+    },
+    {
+      "path": "/data/continuous-es/2014-10.json.gz",
+      "count": 31179,
+      "from": 1412136000,
+      "to": 1414790040
+    },
+    {
+      "path": "/data/continuous-es/2014-11.json.gz",
+      "count": 27029,
+      "from": 1414969200,
+      "to": 1417409940
+    },
+    {
+      "path": "/data/continuous-es/2014-12.json.gz",
+      "count": 29069,
+      "from": 1417410000,
+      "to": 1420064100
+    },
+    {
+      "path": "/data/continuous-es/2015-01.json.gz",
+      "count": 28609,
+      "from": 1420153200,
+      "to": 1422656040
+    },
+    {
+      "path": "/data/continuous-es/2015-02.json.gz",
+      "count": 26884,
+      "from": 1422831600,
+      "to": 1425075240
+    },
+    {
+      "path": "/data/continuous-es/2015-03.json.gz",
+      "count": 30227,
+      "from": 1425250800,
+      "to": 1427860740
+    },
+    {
+      "path": "/data/continuous-es/2015-04.json.gz",
+      "count": 29284,
+      "from": 1427860800,
+      "to": 1430452740
+    },
+    {
+      "path": "/data/continuous-es/2015-05.json.gz",
+      "count": 28089,
+      "from": 1430452800,
+      "to": 1433131140
+    },
+    {
+      "path": "/data/continuous-es/2015-06.json.gz",
+      "count": 29801,
+      "from": 1433131200,
+      "to": 1435723140
+    },
+    {
+      "path": "/data/continuous-es/2015-07.json.gz",
+      "count": 30869,
+      "from": 1435723200,
+      "to": 1438377240
+    },
+    {
+      "path": "/data/continuous-es/2015-08.json.gz",
+      "count": 29139,
+      "from": 1438552800,
+      "to": 1441079940
+    },
+    {
+      "path": "/data/continuous-es/2015-09.json.gz",
+      "count": 29947,
+      "from": 1441080000,
+      "to": 1443671940
+    },
+    {
+      "path": "/data/continuous-es/2015-10.json.gz",
+      "count": 29614,
+      "from": 1443672000,
+      "to": 1446238740
+    },
+    {
+      "path": "/data/continuous-es/2015-11.json.gz",
+      "count": 28441,
+      "from": 1446418800,
+      "to": 1448945940
+    },
+    {
+      "path": "/data/continuous-es/2015-12.json.gz",
+      "count": 29266,
+      "from": 1448946000,
+      "to": 1451599140
+    },
+    {
+      "path": "/data/continuous-es/2016-01.json.gz",
+      "count": 27433,
+      "from": 1451862000,
+      "to": 1454302740
+    },
+    {
+      "path": "/data/continuous-es/2016-02.json.gz",
+      "count": 28434,
+      "from": 1454302800,
+      "to": 1456808340
+    },
+    {
+      "path": "/data/continuous-es/2016-03.json.gz",
+      "count": 29978,
+      "from": 1456808400,
+      "to": 1459483140
+    },
+    {
+      "path": "/data/continuous-es/2016-04.json.gz",
+      "count": 28257,
+      "from": 1459483200,
+      "to": 1461963540
+    },
+    {
+      "path": "/data/continuous-es/2016-05.json.gz",
+      "count": 30065,
+      "from": 1462140000,
+      "to": 1464753540
+    },
+    {
+      "path": "/data/continuous-es/2016-06.json.gz",
+      "count": 29949,
+      "from": 1464753600,
+      "to": 1467345540
+    },
+    {
+      "path": "/data/continuous-es/2016-07.json.gz",
+      "count": 28319,
+      "from": 1467345600,
+      "to": 1470023940
+    },
+    {
+      "path": "/data/continuous-es/2016-08.json.gz",
+      "count": 31085,
+      "from": 1470024000,
+      "to": 1472702340
+    },
+    {
+      "path": "/data/continuous-es/2016-09.json.gz",
+      "count": 29208,
+      "from": 1472702400,
+      "to": 1475269140
+    },
+    {
+      "path": "/data/continuous-es/2016-10.json.gz",
+      "count": 28885,
+      "from": 1475445600,
+      "to": 1477972740
+    },
+    {
+      "path": "/data/continuous-es/2016-11.json.gz",
+      "count": 29479,
+      "from": 1477972800,
+      "to": 1480568340
+    },
+    {
+      "path": "/data/continuous-es/2016-12.json.gz",
+      "count": 27958,
+      "from": 1480568400,
+      "to": 1483135140
+    },
+    {
+      "path": "/data/continuous-es/2017-01.json.gz",
+      "count": 28489,
+      "from": 1483398000,
+      "to": 1485925140
+    },
+    {
+      "path": "/data/continuous-es/2017-02.json.gz",
+      "count": 26839,
+      "from": 1485925200,
+      "to": 1488344340
+    },
+    {
+      "path": "/data/continuous-es/2017-03.json.gz",
+      "count": 30727,
+      "from": 1488344400,
+      "to": 1490993940
+    },
+    {
+      "path": "/data/continuous-es/2017-04.json.gz",
+      "count": 26133,
+      "from": 1491170400,
+      "to": 1493611140
+    },
+    {
+      "path": "/data/continuous-es/2017-05.json.gz",
+      "count": 30690,
+      "from": 1493611200,
+      "to": 1496289540
+    },
+    {
+      "path": "/data/continuous-es/2017-06.json.gz",
+      "count": 29288,
+      "from": 1496289600,
+      "to": 1498856340
+    },
+    {
+      "path": "/data/continuous-es/2017-07.json.gz",
+      "count": 28107,
+      "from": 1499032800,
+      "to": 1501559940
+    },
+    {
+      "path": "/data/continuous-es/2017-08.json.gz",
+      "count": 31117,
+      "from": 1501560000,
+      "to": 1504238340
+    },
+    {
+      "path": "/data/continuous-es/2017-09.json.gz",
+      "count": 27761,
+      "from": 1504238400,
+      "to": 1506718740
+    },
+    {
+      "path": "/data/continuous-es/2017-10.json.gz",
+      "count": 29854,
+      "from": 1506895200,
+      "to": 1509508740
+    },
+    {
+      "path": "/data/continuous-es/2017-11.json.gz",
+      "count": 29303,
+      "from": 1509508800,
+      "to": 1512104340
+    },
+    {
+      "path": "/data/continuous-es/2017-12.json.gz",
+      "count": 26479,
+      "from": 1512104400,
+      "to": 1514584740
+    },
+    {
+      "path": "/data/continuous-es/2018-01.json.gz",
+      "count": 30021,
+      "from": 1514847600,
+      "to": 1517461140
+    },
+    {
+      "path": "/data/continuous-es/2018-02.json.gz",
+      "count": 27063,
+      "from": 1517461200,
+      "to": 1519880340
+    },
+    {
+      "path": "/data/continuous-es/2018-03.json.gz",
+      "count": 28281,
+      "from": 1519880400,
+      "to": 1522357140
+    },
+    {
+      "path": "/data/continuous-es/2018-04.json.gz",
+      "count": 28964,
+      "from": 1522620000,
+      "to": 1525147140
+    },
+    {
+      "path": "/data/continuous-es/2018-05.json.gz",
+      "count": 31083,
+      "from": 1525147200,
+      "to": 1527825540
+    },
+    {
+      "path": "/data/continuous-es/2018-06.json.gz",
+      "count": 28201,
+      "from": 1527825600,
+      "to": 1530305940
+    },
+    {
+      "path": "/data/continuous-es/2018-07.json.gz",
+      "count": 29885,
+      "from": 1530482400,
+      "to": 1533095940
+    },
+    {
+      "path": "/data/continuous-es/2018-08.json.gz",
+      "count": 30902,
+      "from": 1533096000,
+      "to": 1535749200
+    },
+    {
+      "path": "/data/continuous-es/2018-09.json.gz",
+      "count": 27286,
+      "from": 1535925600,
+      "to": 1538366340
+    },
+    {
+      "path": "/data/continuous-es/2018-10.json.gz",
+      "count": 31365,
+      "from": 1538366400,
+      "to": 1541044740
+    },
+    {
+      "path": "/data/continuous-es/2018-11.json.gz",
+      "count": 29225,
+      "from": 1541044800,
+      "to": 1543615140
+    },
+    {
+      "path": "/data/continuous-es/2018-12.json.gz",
+      "count": 26653,
+      "from": 1543791600,
+      "to": 1546293540
+    },
+    {
+      "path": "/data/continuous-es/2019-01.json.gz",
+      "count": 30157,
+      "from": 1546383600,
+      "to": 1548997140
+    },
+    {
+      "path": "/data/continuous-es/2019-02.json.gz",
+      "count": 26865,
+      "from": 1548997200,
+      "to": 1551416340
+    },
+    {
+      "path": "/data/continuous-es/2019-03.json.gz",
+      "count": 28646,
+      "from": 1551416400,
+      "to": 1554091140
+    },
+    {
+      "path": "/data/continuous-es/2019-04.json.gz",
+      "count": 28570,
+      "from": 1554091200,
+      "to": 1556683140
+    },
+    {
+      "path": "/data/continuous-es/2019-05.json.gz",
+      "count": 30788,
+      "from": 1556683200,
+      "to": 1559336340
+    },
+    {
+      "path": "/data/continuous-es/2019-06.json.gz",
+      "count": 27617,
+      "from": 1559512800,
+      "to": 1561953540
+    },
+    {
+      "path": "/data/continuous-es/2019-07.json.gz",
+      "count": 30888,
+      "from": 1561953600,
+      "to": 1564631940
+    },
+    {
+      "path": "/data/continuous-es/2019-08.json.gz",
+      "count": 29663,
+      "from": 1564632000,
+      "to": 1567198740
+    },
+    {
+      "path": "/data/continuous-es/2019-09.json.gz",
+      "count": 28773,
+      "from": 1567375200,
+      "to": 1569902340
+    },
+    {
+      "path": "/data/continuous-es/2019-10.json.gz",
+      "count": 31369,
+      "from": 1569902400,
+      "to": 1572580740
+    },
+    {
+      "path": "/data/continuous-es/2019-11.json.gz",
+      "count": 27847,
+      "from": 1572580800,
+      "to": 1575051240
+    },
+    {
+      "path": "/data/continuous-es/2019-12.json.gz",
+      "count": 28347,
+      "from": 1575241200,
+      "to": 1577829540
+    },
+    {
+      "path": "/data/continuous-es/2020-01.json.gz",
+      "count": 29776,
+      "from": 1577919600,
+      "to": 1580507940
+    },
+    {
+      "path": "/data/continuous-es/2020-02.json.gz",
+      "count": 27072,
+      "from": 1580684400,
+      "to": 1582927140
+    },
+    {
+      "path": "/data/continuous-es/2020-03.json.gz",
+      "count": 29149,
+      "from": 1583103600,
+      "to": 1585713540
+    },
+    {
+      "path": "/data/continuous-es/2020-04.json.gz",
+      "count": 28665,
+      "from": 1585713600,
+      "to": 1588305540
+    },
+    {
+      "path": "/data/continuous-es/2020-05.json.gz",
+      "count": 28437,
+      "from": 1588305600,
+      "to": 1590983940
+    },
+    {
+      "path": "/data/continuous-es/2020-06.json.gz",
+      "count": 30030,
+      "from": 1590984000,
+      "to": 1593575940
+    },
+    {
+      "path": "/data/continuous-es/2020-07.json.gz",
+      "count": 30809,
+      "from": 1593576000,
+      "to": 1596229140
+    },
+    {
+      "path": "/data/continuous-es/2020-08.json.gz",
+      "count": 29021,
+      "from": 1596405600,
+      "to": 1598932740
+    },
+    {
+      "path": "/data/continuous-es/2020-09.json.gz",
+      "count": 29805,
+      "from": 1598932800,
+      "to": 1601524740
+    },
+    {
+      "path": "/data/continuous-es/2020-10.json.gz",
+      "count": 29667,
+      "from": 1601524800,
+      "to": 1604091540
+    },
+    {
+      "path": "/data/continuous-es/2020-11.json.gz",
+      "count": 28587,
+      "from": 1604271600,
+      "to": 1606798740
+    },
+    {
+      "path": "/data/continuous-es/2020-12.json.gz",
+      "count": 29452,
+      "from": 1606798800,
+      "to": 1609451940
+    },
+    {
+      "path": "/data/continuous-es/2021-01.json.gz",
+      "count": 27432,
+      "from": 1609714800,
+      "to": 1612155540
+    },
+    {
+      "path": "/data/continuous-es/2021-02.json.gz",
+      "count": 27073,
+      "from": 1612155600,
+      "to": 1614574740
+    },
+    {
+      "path": "/data/continuous-es/2021-03.json.gz",
+      "count": 31394,
+      "from": 1614574800,
+      "to": 1617249540
+    },
+    {
+      "path": "/data/continuous-es/2021-04.json.gz",
+      "count": 29183,
+      "from": 1617249600,
+      "to": 1619816340
+    },
+    {
+      "path": "/data/continuous-es/2021-05.json.gz",
+      "count": 28790,
+      "from": 1619992800,
+      "to": 1622519940
+    },
+    {
+      "path": "/data/continuous-es/2021-06.json.gz",
+      "count": 30066,
+      "from": 1622520000,
+      "to": 1625111940
+    },
+    {
+      "path": "/data/continuous-es/2021-07.json.gz",
+      "count": 29750,
+      "from": 1625112000,
+      "to": 1627678740
+    },
+    {
+      "path": "/data/continuous-es/2021-08.json.gz",
+      "count": 30709,
+      "from": 1627855200,
+      "to": 1630468740
+    },
+    {
+      "path": "/data/continuous-es/2021-09.json.gz",
+      "count": 30113,
+      "from": 1630468800,
+      "to": 1633060740
+    },
+    {
+      "path": "/data/continuous-es/2021-10.json.gz",
+      "count": 28978,
+      "from": 1633060800,
+      "to": 1635739140
+    },
+    {
+      "path": "/data/continuous-es/2021-11.json.gz",
+      "count": 29884,
+      "from": 1635739200,
+      "to": 1638334740
+    },
+    {
+      "path": "/data/continuous-es/2021-12.json.gz",
+      "count": 29993,
+      "from": 1638334800,
+      "to": 1640987940
+    },
+    {
+      "path": "/data/continuous-es/2022-01.json.gz",
+      "count": 29100,
+      "from": 1641164400,
+      "to": 1643691540
+    },
+    {
+      "path": "/data/continuous-es/2022-02.json.gz",
+      "count": 27360,
+      "from": 1643691600,
+      "to": 1646110740
+    },
+    {
+      "path": "/data/continuous-es/2022-03.json.gz",
+      "count": 31740,
+      "from": 1646110800,
+      "to": 1648785540
+    },
+    {
+      "path": "/data/continuous-es/2022-04.json.gz",
+      "count": 27237,
+      "from": 1648785600,
+      "to": 1651265940
+    },
+    {
+      "path": "/data/continuous-es/2022-05.json.gz",
+      "count": 30480,
+      "from": 1651442400,
+      "to": 1654055940
+    },
+    {
+      "path": "/data/continuous-es/2022-06.json.gz",
+      "count": 30120,
+      "from": 1654056000,
+      "to": 1656647940
+    },
+    {
+      "path": "/data/continuous-es/2022-07.json.gz",
+      "count": 28740,
+      "from": 1656648000,
+      "to": 1659326340
+    },
+    {
+      "path": "/data/continuous-es/2022-08.json.gz",
+      "count": 31735,
+      "from": 1659326400,
+      "to": 1662004740
+    },
+    {
+      "path": "/data/continuous-es/2022-09.json.gz",
+      "count": 29760,
+      "from": 1662004800,
+      "to": 1664571540
+    },
+    {
+      "path": "/data/continuous-es/2022-10.json.gz",
+      "count": 29340,
+      "from": 1664748000,
+      "to": 1667275140
+    },
+    {
+      "path": "/data/continuous-es/2022-11.json.gz",
+      "count": 29893,
+      "from": 1667275200,
+      "to": 1669870740
+    },
+    {
+      "path": "/data/continuous-es/2022-12.json.gz",
+      "count": 28618,
+      "from": 1669870800,
+      "to": 1672437540
+    },
+    {
+      "path": "/data/continuous-es/2023-01.json.gz",
+      "count": 29095,
+      "from": 1672700400,
+      "to": 1675227540
+    },
+    {
+      "path": "/data/continuous-es/2023-02.json.gz",
+      "count": 27359,
+      "from": 1675227600,
+      "to": 1677646740
+    },
+    {
+      "path": "/data/continuous-es/2023-03.json.gz",
+      "count": 31379,
+      "from": 1677646800,
+      "to": 1680296340
+    },
+    {
+      "path": "/data/continuous-es/2023-04.json.gz",
+      "count": 27464,
+      "from": 1680472800,
+      "to": 1682913540
+    },
+    {
+      "path": "/data/continuous-es/2023-05.json.gz",
+      "count": 31485,
+      "from": 1682913600,
+      "to": 1685591940
+    },
+    {
+      "path": "/data/continuous-es/2023-06.json.gz",
+      "count": 29735,
+      "from": 1685592000,
+      "to": 1688158740
+    },
+    {
+      "path": "/data/continuous-es/2023-07.json.gz",
+      "count": 28831,
+      "from": 1688335200,
+      "to": 1690862340
+    },
+    {
+      "path": "/data/continuous-es/2023-08.json.gz",
+      "count": 31716,
+      "from": 1690862400,
+      "to": 1693540740
+    },
+    {
+      "path": "/data/continuous-es/2023-09.json.gz",
+      "count": 28339,
+      "from": 1693540800,
+      "to": 1696021140
+    },
+    {
+      "path": "/data/continuous-es/2023-10.json.gz",
+      "count": 30712,
+      "from": 1696197600,
+      "to": 1698811140
+    },
+    {
+      "path": "/data/continuous-es/2023-11.json.gz",
+      "count": 29870,
+      "from": 1698811200,
+      "to": 1701406740
+    },
+    {
+      "path": "/data/continuous-es/2023-12.json.gz",
+      "count": 27211,
+      "from": 1701406800,
+      "to": 1703887140
+    },
+    {
+      "path": "/data/continuous-es/2024-01.json.gz",
+      "count": 30467,
+      "from": 1704150000,
+      "to": 1706763540
+    },
+    {
+      "path": "/data/continuous-es/2024-02.json.gz",
+      "count": 28706,
+      "from": 1706763600,
+      "to": 1709269140
+    },
+    {
+      "path": "/data/continuous-es/2024-03.json.gz",
+      "count": 27579,
+      "from": 1709269200,
+      "to": 1711943940
+    },
+    {
+      "path": "/data/continuous-es/2024-04.json.gz",
+      "count": 30351,
+      "from": 1711944000,
+      "to": 1714535940
+    },
+    {
+      "path": "/data/continuous-es/2024-05.json.gz",
+      "count": 31109,
+      "from": 1714536000,
+      "to": 1717189140
+    },
+    {
+      "path": "/data/continuous-es/2024-06.json.gz",
+      "count": 27675,
+      "from": 1717365600,
+      "to": 1719806340
+    },
+    {
+      "path": "/data/continuous-es/2024-07.json.gz",
+      "count": 31244,
+      "from": 1719806400,
+      "to": 1722484740
+    },
+    {
+      "path": "/data/continuous-es/2024-08.json.gz",
+      "count": 29996,
+      "from": 1722484800,
+      "to": 1725051540
+    },
+    {
+      "path": "/data/continuous-es/2024-09.json.gz",
+      "count": 29085,
+      "from": 1725228000,
+      "to": 1727755140
+    },
+    {
+      "path": "/data/continuous-es/2024-10.json.gz",
+      "count": 31731,
+      "from": 1727755200,
+      "to": 1730433540
+    },
+    {
+      "path": "/data/continuous-es/2024-11.json.gz",
+      "count": 28153,
+      "from": 1730433600,
+      "to": 1732904040
+    },
+    {
+      "path": "/data/continuous-es/2024-12.json.gz",
+      "count": 28735,
+      "from": 1733094000,
+      "to": 1735682340
+    },
+    {
+      "path": "/data/continuous-es/2025-01.json.gz",
+      "count": 29668,
+      "from": 1735772400,
+      "to": 1738360740
+    },
+    {
+      "path": "/data/continuous-es/2025-02.json.gz",
+      "count": 27357,
+      "from": 1738537200,
+      "to": 1740779940
+    },
+    {
+      "path": "/data/continuous-es/2025-03.json.gz",
+      "count": 29340,
+      "from": 1740956400,
+      "to": 1743479940
+    },
+    {
+      "path": "/data/continuous-es/2025-04.json.gz",
+      "count": 28979,
+      "from": 1743480000,
+      "to": 1746071940
+    },
+    {
+      "path": "/data/continuous-es/2025-05.json.gz",
+      "count": 29759,
+      "from": 1746072000,
+      "to": 1748638740
+    },
+    {
+      "path": "/data/continuous-es/2025-06.json.gz",
+      "count": 29098,
+      "from": 1748815200,
+      "to": 1751342340
+    },
+    {
+      "path": "/data/continuous-es/2025-07.json.gz",
+      "count": 31271,
+      "from": 1751342400,
+      "to": 1754020740
+    },
+    {
+      "path": "/data/continuous-es/2025-08.json.gz",
+      "count": 28975,
+      "from": 1754020800,
+      "to": 1756699140
+    },
+    {
+      "path": "/data/continuous-es/2025-09.json.gz",
+      "count": 30102,
+      "from": 1756699200,
+      "to": 1759291140
+    },
+    {
+      "path": "/data/continuous-es/2025-10.json.gz",
+      "count": 31374,
+      "from": 1759291200,
+      "to": 1761944340
+    },
+    {
+      "path": "/data/continuous-es/2025-11.json.gz",
+      "count": 26842,
+      "from": 1762124400,
+      "to": 1764565140
+    },
+    {
+      "path": "/data/continuous-es/2025-12.json.gz",
+      "count": 29772,
+      "from": 1764565200,
+      "to": 1767218340
+    },
+    {
+      "path": "/data/continuous-es/2026-01.json.gz",
+      "count": 28740,
+      "from": 1767308400,
+      "to": 1769810340
+    },
+    {
+      "path": "/data/continuous-es/2026-02.json.gz",
+      "count": 27355,
+      "from": 1769986800,
+      "to": 1772229540
+    },
+    {
+      "path": "/data/continuous-es/2026-03.json.gz",
+      "count": 30720,
+      "from": 1772406000,
+      "to": 1775015940
+    },
+    {
+      "path": "/data/continuous-es/2026-04.json.gz",
+      "count": 29894,
+      "from": 1775016000,
+      "to": 1777607940
+    },
+    {
+      "path": "/data/continuous-es/2026-05.json.gz",
+      "count": 28740,
+      "from": 1777608000,
+      "to": 1780286340
+    },
+    {
+      "path": "/data/continuous-es/2026-06.json.gz",
+      "count": 30120,
+      "from": 1780286400,
+      "to": 1782878340
+    },
+    {
+      "path": "/data/continuous-es/2026-07.json.gz",
+      "count": 23913,
+      "from": 1782878400,
+      "to": 1784926740
+    }
+  ],
+  "segments": [
+    {
+      "time": 1197586800,
+      "contract": "ESH2008"
+    },
+    {
+      "time": 1205445600,
+      "contract": "ESM2008"
+    },
+    {
+      "time": 1213308000,
+      "contract": "ESU2008"
+    },
+    {
+      "time": 1221170400,
+      "contract": "ESZ2008"
+    },
+    {
+      "time": 1229036400,
+      "contract": "ESH2009"
+    },
+    {
+      "time": 1236895200,
+      "contract": "ESM2009"
+    },
+    {
+      "time": 1244757600,
+      "contract": "ESU2009"
+    },
+    {
+      "time": 1252620000,
+      "contract": "ESZ2009"
+    },
+    {
+      "time": 1260745200,
+      "contract": "ESH2010"
+    },
+    {
+      "time": 1268604000,
+      "contract": "ESM2010"
+    },
+    {
+      "time": 1276466400,
+      "contract": "ESU2010"
+    },
+    {
+      "time": 1284328800,
+      "contract": "ESZ2010"
+    },
+    {
+      "time": 1292194800,
+      "contract": "ESH2011"
+    },
+    {
+      "time": 1300053600,
+      "contract": "ESM2011"
+    },
+    {
+      "time": 1307916000,
+      "contract": "ESU2011"
+    },
+    {
+      "time": 1315778400,
+      "contract": "ESZ2011"
+    },
+    {
+      "time": 1323644400,
+      "contract": "ESH2012"
+    },
+    {
+      "time": 1331503200,
+      "contract": "ESM2012"
+    },
+    {
+      "time": 1339365600,
+      "contract": "ESU2012"
+    },
+    {
+      "time": 1347832800,
+      "contract": "ESZ2012"
+    },
+    {
+      "time": 1355698800,
+      "contract": "ESH2013"
+    },
+    {
+      "time": 1362952800,
+      "contract": "ESM2013"
+    },
+    {
+      "time": 1371420000,
+      "contract": "ESU2013"
+    },
+    {
+      "time": 1379282400,
+      "contract": "ESZ2013"
+    },
+    {
+      "time": 1387148400,
+      "contract": "ESH2014"
+    },
+    {
+      "time": 1395007200,
+      "contract": "ESM2014"
+    },
+    {
+      "time": 1402869600,
+      "contract": "ESU2014"
+    },
+    {
+      "time": 1410732000,
+      "contract": "ESZ2014"
+    },
+    {
+      "time": 1418598000,
+      "contract": "ESH2015"
+    },
+    {
+      "time": 1426456800,
+      "contract": "ESM2015"
+    },
+    {
+      "time": 1434319200,
+      "contract": "ESU2015"
+    },
+    {
+      "time": 1442181600,
+      "contract": "ESZ2015"
+    },
+    {
+      "time": 1450047600,
+      "contract": "ESH2016"
+    },
+    {
+      "time": 1457906400,
+      "contract": "ESM2016"
+    },
+    {
+      "time": 1465768800,
+      "contract": "ESU2016"
+    },
+    {
+      "time": 1473631200,
+      "contract": "ESZ2016"
+    },
+    {
+      "time": 1481497200,
+      "contract": "ESH2017"
+    },
+    {
+      "time": 1489356000,
+      "contract": "ESM2017"
+    },
+    {
+      "time": 1497218400,
+      "contract": "ESU2017"
+    },
+    {
+      "time": 1505080800,
+      "contract": "ESZ2017"
+    },
+    {
+      "time": 1512946800,
+      "contract": "ESH2018"
+    },
+    {
+      "time": 1520892000,
+      "contract": "ESM2018"
+    },
+    {
+      "time": 1528754400,
+      "contract": "ESU2018"
+    },
+    {
+      "time": 1537135200,
+      "contract": "ESZ2018"
+    },
+    {
+      "time": 1545001200,
+      "contract": "ESH2019"
+    },
+    {
+      "time": 1552255200,
+      "contract": "ESM2019"
+    },
+    {
+      "time": 1560722400,
+      "contract": "ESU2019"
+    },
+    {
+      "time": 1568584800,
+      "contract": "ESZ2019"
+    },
+    {
+      "time": 1576450800,
+      "contract": "ESH2020"
+    },
+    {
+      "time": 1584396000,
+      "contract": "ESM2020"
+    },
+    {
+      "time": 1592258400,
+      "contract": "ESU2020"
+    },
+    {
+      "time": 1600034400,
+      "contract": "ESZ2020"
+    },
+    {
+      "time": 1607900400,
+      "contract": "ESH2021"
+    },
+    {
+      "time": 1615759200,
+      "contract": "ESM2021"
+    },
+    {
+      "time": 1623621600,
+      "contract": "ESU2021"
+    },
+    {
+      "time": 1631484000,
+      "contract": "ESZ2021"
+    },
+    {
+      "time": 1639350000,
+      "contract": "ESH2022"
+    },
+    {
+      "time": 1647208800,
+      "contract": "ESM2022"
+    },
+    {
+      "time": 1655157600,
+      "contract": "ESU2022"
+    },
+    {
+      "time": 1663020000,
+      "contract": "ESZ2022"
+    },
+    {
+      "time": 1670886000,
+      "contract": "ESH2023"
+    },
+    {
+      "time": 1678744800,
+      "contract": "ESM2023"
+    },
+    {
+      "time": 1686607200,
+      "contract": "ESU2023"
+    },
+    {
+      "time": 1694469600,
+      "contract": "ESZ2023"
+    },
+    {
+      "time": 1702335600,
+      "contract": "ESH2024"
+    },
+    {
+      "time": 1710194400,
+      "contract": "ESM2024"
+    },
+    {
+      "time": 1718661600,
+      "contract": "ESU2024"
+    },
+    {
+      "time": 1726524000,
+      "contract": "ESZ2024"
+    },
+    {
+      "time": 1734390000,
+      "contract": "ESH2025"
+    },
+    {
+      "time": 1742248800,
+      "contract": "ESM2025"
+    },
+    {
+      "time": 1750111200,
+      "contract": "ESU2025"
+    },
+    {
+      "time": 1757973600,
+      "contract": "ESZ2025"
+    },
+    {
+      "time": 1765839600,
+      "contract": "ESH2026"
+    },
+    {
+      "time": 1773698400,
+      "contract": "ESM2026"
+    },
+    {
+      "time": 1781560800,
+      "contract": "ESU2026"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXT REPLAY</title><body><p>正在打开 NEXT REPLAY…</p>
+<script>
+const base = "/next-replay/";
+if (location.pathname.startsWith(base)) {
+  const route = "/" + location.pathname.slice(base.length);
+  location.replace(base + "#" + route + location.search + location.hash);
+}
+</script><a href="/next-replay/">打开 NEXT REPLAY</a></body></html>
